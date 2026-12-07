@@ -1,7 +1,7 @@
 services:
   - name: gapp-pg-db-backup
     type: cron
-    schedule: "0 11 * * 0"
+    schedule: "0 11 * * *"
     region: oregon
     env: docker
     plan: starter
